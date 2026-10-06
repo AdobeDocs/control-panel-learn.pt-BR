@@ -11,18 +11,24 @@ role: Admin
 level: Experienced
 recommendations: noDisplay, noCatalog
 exl-id: 57a51ec2-7ac5-4e2c-bd58-e259e2acb4f1
-TQID: https://experienceleague.adobe.com/5DzK8amd3azK1kPO4--F8ltID-RzAWyUtGtpxvKK-Yg
+TQID: 'https://experienceleague.adobe.com/5DzK8amd3azK1kPO4--F8ltID-RzAWyUtGtpxvKK-Yg'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
+    internal-label: Campaign
+feature_v2:
+  - id: ae9127b0-c11d-467b-903d-a84cef43f6ed
+    internal-label: Control Panel
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-source-git-commit: 9b8483fbaa7dce7f908c79e929d3b9628fd8fa44
-workflow-type: ht
-source-wordcount: 259
+    internal-label: Admin
+level_v2:
+  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
+    internal-label: Experienced
+source-git-commit: e4a8e51ee4016895090eb90d528d0a2707fd0225
+workflow-type: tm+mt
+source-wordcount: '259'
 ht-degree: 100%
-
 ---
-
 # Tutoriais do painel de controle
 
 O painel de controle do Adobe Campaign permite que os administradores do Adobe Campaign monitorem os ativos principais e executem tarefas administrativas, como gerenciar o armazenamento SFTP por instância, gerenciar chaves GPG ou subdomínios e certificados.
@@ -46,7 +52,9 @@ O painel de controle do Adobe Campaign permite que os administradores do Adobe C
     </a>
     <div>
       <a href="./subdomains-and-certificates/subdomain-delegation.md">
-    <strong>Como delegar subdomínios ao Adobe Campaign (vídeo)</strong></div>
+    <strong>Como delegar subdomínios ao Adobe Campaign (vídeo)</strong>
+    </a>
+    </div>
     <p>
     <em>Saiba como delegar completamente um subdomínio ao Adobe Campaign.</em>
     <p>
@@ -57,7 +65,9 @@ O painel de controle do Adobe Campaign permite que os administradores do Adobe C
     </a>
     <div>
     <a href="./subdomains-and-certificates/google-txt-record-management.md">
-    <strong>Gerenciamento de registros TXT do Google (vídeos)</strong></div>
+    <strong>Gerenciamento de registros TXT do Google (vídeos)</strong>
+    </a>
+    </div>
     <p>
     <em> Saiba como adicionar registro de verificação do site Google TXT a todos os seus subdomínios usados para enviar emails para endereços GMAIL por meio do Painel de controle do Campaign.</em>
     <p>
@@ -68,7 +78,9 @@ O painel de controle do Adobe Campaign permite que os administradores do Adobe C
     </a>
     <div>
       <a href="./sftp-management/connect-to-sftp-server.md">
-    <strong>Conectando-se a um servidor SFTP</strong></div>
+    <strong>Conectando-se a um servidor SFTP</strong>
+    </a>
+    </div>
     <p>
     <em>Saiba como se conectar ao servidor SFTP usando um aplicativo SFTP cliente, usando as chaves que você armazenou no Painel de controle. </em>
     <p>
